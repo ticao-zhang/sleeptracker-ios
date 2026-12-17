@@ -16,6 +16,8 @@ You can remove SleepTracker's saved records and ratings from **Settings → Dele
 
 If you add your own OpenAI API key and confirm an analysis for a selected night, SleepTracker sends that night's date, sleep and stage durations, awake count, bed and wake times, and sleep goal to the OpenAI API. The request is handled under OpenAI's terms and may incur API charges. The app asks for confirmation before each request. The key is stored in the device Keychain and can be removed in Settings.
 
+OpenAI states that API data is not used to train models by default. Its API abuse-monitoring logs may include request content and are generally retained for up to 30 days, subject to account controls and exceptions. See [OpenAI API data controls](https://developers.openai.com/api/docs/guides/your-data) for current details.
+
 Deleting SleepTracker records or removing the key does not delete information already sent to OpenAI. Manage any such information under the relevant OpenAI account and terms.
 
 ## Intended use

@@ -10,6 +10,8 @@ struct PrivacyPolicyView: View {
 
             Section("Optional OpenAI analysis") {
                 Text("If you enter an API key and confirm an analysis for a specific night, SleepTracker sends that night’s date, sleep and stage durations, awake count, bed and wake times, and sleep goal to OpenAI’s API. The request is processed under OpenAI’s terms and may incur API charges.")
+                Text("OpenAI says API data is not used to train models by default. API abuse-monitoring logs may include request content and are generally retained for up to 30 days, subject to account controls and exceptions.")
+                Link("OpenAI API data controls", destination: URL(string: "https://developers.openai.com/api/docs/guides/your-data")!)
                 Text("The API key is stored in this device’s Keychain. Remove it in Settings at any time, or cancel an analysis before sending.")
             }
 
